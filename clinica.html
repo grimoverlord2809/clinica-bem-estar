@@ -1,0 +1,652 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Clínica Médica Bem Estar — Cuidamos da sua saúde com excelência. Consultas médicas, exames, especialidades e muito mais em um só lugar." />
+  <meta name="keywords" content="clínica médica, consulta médica, saúde, exames, especialistas, Clínica Médica Bem Estar" />
+  <meta name="author" content="Clínica Médica Bem Estar" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Clínica Médica Bem Estar | Cuidando de Você" />
+  <meta property="og:description" content="A Clínica Médica Bem Estar oferece atendimento médico de qualidade com especialistas em diversas áreas da saúde." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=1200" />
+  <title>Clínica Médica Bem Estar | Cuidando de Você com Excelência</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <!-- CSS externo -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+<!-- ===== TOPBAR ===== -->
+<div class="topbar">
+  <div class="topbar-left">
+    <span><i class="fa fa-phone"></i>(86) 99950-4284</span>
+    <span><i class="fa fa-envelope"></i>waldiney99@gmail.com</span>
+  </div>
+  <div class="topbar-right">
+    <span><i class="fa fa-clock"></i>Seg–Sex: 07h–20h &nbsp;|&nbsp; Sáb: 08h–14h</span>
+    <a href="#contato"><i class="fa fa-calendar-check"></i>Agendar Consulta</a>
+  </div>
+</div>
+
+<!-- ===== NAVBAR ===== -->
+<nav id="navbar">
+  <a href="#" class="logo">
+    <img src="assets/img/logo-bem-estar.png" alt="Clínica Médica Bem Estar" style="height:146px;" />
+  </a>
+
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#sobre" class="active">Sobre</a></li>
+    <li class="nav-dropdown">
+      <a href="#servicos">Serviços</a>
+      <ul class="dropdown-menu">
+        <li><a href="#servicos"><i class="fa fa-stethoscope" style="color:var(--blue-main);margin-right:8px"></i>Clínica Geral</a></li>
+        <li><a href="#servicos"><i class="fa fa-heartbeat" style="color:var(--blue-main);margin-right:8px"></i>Cardiologia</a></li>
+        <li><a href="#servicos"><i class="fa fa-brain" style="color:var(--blue-main);margin-right:8px"></i>Neurologia</a></li>
+        <li><a href="#servicos"><i class="fa fa-bone" style="color:var(--blue-main);margin-right:8px"></i>Ortopedia</a></li>
+        <li><a href="#servicos"><i class="fa fa-eye" style="color:var(--blue-main);margin-right:8px"></i>Oftalmologia</a></li>
+        <li><a href="#servicos"><i class="fa fa-baby" style="color:var(--blue-main);margin-right:8px"></i>Pediatria</a></li>
+      </ul>
+    </li>
+    <li><a href="#medicos">Médicos</a></li>
+    <li><a href="#horarios">Horários</a></li>
+    <li><a href="#depoimentos">Depoimentos</a></li>
+    <li><a href="#contato">Contato</a></li>
+  </ul>
+
+  <div class="nav-search" id="navSearch">
+    <i class="fa fa-search" onclick="triggerSearch()"></i>
+    <input type="text" id="navSearchInput" placeholder="Buscar especialidade..." onkeydown="if(event.key==='Enter') triggerSearch()" />
+  </div>
+
+  <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="hero">
+  <div class="hero-bg" id="heroBg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <span class="hero-badge"><i class="fa fa-shield-heart"></i> &nbsp;Saúde de Excelência</span>
+    <h1>Clínica Médica <em>Bem Estar</em><br>Cuidamos de Você com<br><em>Carinho e Tecnologia</em></h1>
+    <p>A <strong>Clínica Médica Bem Estar</strong> reúne especialistas de referência, tecnologia de ponta e atendimento humanizado para garantir sua saúde e bem-estar em cada etapa da vida.</p>
+    <div class="hero-buttons">
+      <a href="#contato" class="btn btn-primary"><i class="fa fa-calendar-check"></i>Agendar Consulta</a>
+      <a href="#servicos" class="btn btn-outline"><i class="fa fa-circle-info"></i>Nossos Serviços</a>
+    </div>
+  </div>
+  <div class="scroll-indicator"><i class="fa fa-chevron-down"></i></div>
+</section>
+
+<!-- ===== STATS ===== -->
+<div class="stats-bar">
+  <div class="stat-item">
+    <div class="stat-number" data-count="18500">0<span>+</span></div>
+    <div class="stat-label">Pacientes Atendidos</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-number" data-count="42">0<span>+</span></div>
+    <div class="stat-label">Especialistas</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-number" data-count="15">0<span>+</span></div>
+    <div class="stat-label">Anos de Experiência</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-number" data-count="98">0<span>%</span></div>
+    <div class="stat-label">Satisfação dos Pacientes</div>
+  </div>
+</div>
+
+<!-- ===== SOBRE ===== -->
+<section id="sobre">
+  <div class="about-grid">
+    <div class="about-img-wrap">
+      <img src="https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?auto=format&fit=crop&w=800&q=80" alt="Equipe médica Clínica Médica Bem Estar" loading="lazy" />
+      <div class="about-badge-float">
+        <i class="fa fa-award"></i>
+        <div>
+          <strong>ISO 9001</strong>
+          <span>Certificação de Qualidade</span>
+        </div>
+      </div>
+    </div>
+    <div class="about-text">
+      <div class="section-tag">Quem Somos</div>
+      <h2>A Clínica Médica Bem Estar é sinônimo de cuidado e confiança</h2>
+      <p>Fundada em 2009, a <strong>Clínica Médica Bem Estar</strong> nasceu com a missão de oferecer atendimento médico acessível e de altíssima qualidade. Contamos com estrutura moderna, equipamentos de última geração e uma equipe multidisciplinar comprometida.</p>
+      <p>Acreditamos que saúde é um direito de todos, e por isso combinamos tecnologia avançada com um atendimento verdadeiramente humanizado.</p>
+      <ul class="about-list">
+        <li><i class="fa fa-check-circle"></i><span>Consultas presenciais e por telemedicina disponíveis</span></li>
+        <li><i class="fa fa-check-circle"></i><span>Exames laboratoriais com resultados rápidos e online</span></li>
+        <li><i class="fa fa-check-circle"></i><span>Estacionamento gratuito e acessibilidade total</span></li>
+        <li><i class="fa fa-check-circle"></i><span>Atendimento por convênio e particular</span></li>
+        <li><i class="fa fa-check-circle"></i><span>Prontuário eletrônico integrado e seguro</span></li>
+        <li><i class="fa fa-check-circle"></i><span>Farmácia parceira com desconto exclusivo</span></li>
+      </ul>
+      <a href="#contato" class="btn btn-primary" style="margin-top:10px"><i class="fa fa-calendar-plus"></i>Marcar Consulta</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SERVIÇOS ===== -->
+<section id="servicos">
+  <div class="section-header">
+    <span class="section-tag">O Que Oferecemos</span>
+    <h2>Especialidades e Serviços</h2>
+    <p>Mais de 20 especialidades médicas para cuidar de você e da sua família com a atenção que vocês merecem.</p>
+    <div class="divider"></div>
+  </div>
+  <div class="services-grid">
+
+    <div class="service-card">
+      <div class="service-icon"><i class="fa fa-stethoscope"></i></div>
+      <h3>Clínica Geral</h3>
+      <p>Atendimento primário completo para adultos e crianças com foco em prevenção e diagnóstico.</p>
+      <ul class="service-list">
+        <li>Check-up anual</li>
+        <li>Consultas de rotina</li>
+        <li>Rastreamento de doenças crônicas</li>
+      </ul>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon"><i class="fa fa-heartbeat"></i></div>
+      <h3>Cardiologia</h3>
+      <p>Diagnóstico e tratamento de doenças do coração com tecnologia de ponta.</p>
+      <ul class="service-list">
+        <li>Eletrocardiograma (ECG)</li>
+        <li>Ecocardiograma</li>
+        <li>Holter 24 horas</li>
+      </ul>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon"><i class="fa fa-brain"></i></div>
+      <h3>Neurologia</h3>
+      <p>Cuidado especializado do sistema nervoso central e periférico.</p>
+      <ul class="service-list">
+        <li>Eletroencefalograma</li>
+        <li>Tratamento de enxaqueca</li>
+        <li>Avaliação cognitiva</li>
+      </ul>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon"><i class="fa fa-bone"></i></div>
+      <h3>Ortopedia</h3>
+      <p>Tratamento de lesões e doenças do sistema musculoesquelético.</p>
+      <ul class="service-list">
+        <li>Infiltrações articulares</li>
+        <li>Ressonância magnética</li>
+        <li>Fisioterapia integrada</li>
+      </ul>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon"><i class="fa fa-eye"></i></div>
+      <h3>Oftalmologia</h3>
+      <p>Avaliação e tratamento da saúde ocular para toda a família.</p>
+      <ul class="service-list">
+        <li>Exame de visão completo</li>
+        <li>Mapeamento de retina</li>
+        <li>Tratamento de glaucoma</li>
+      </ul>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon"><i class="fa fa-baby"></i></div>
+      <h3>Pediatria</h3>
+      <p>Cuidado especializado do nascimento à adolescência com carinho e atenção.</p>
+      <ul class="service-list">
+        <li>Puericultura e vacinação</li>
+        <li>Acompanhamento do desenvolvimento</li>
+        <li>Atendimento de urgência infantil</li>
+      </ul>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon"><i class="fa fa-flask"></i></div>
+      <h3>Laboratório</h3>
+      <p>Exames laboratoriais com coleta rápida, resultado online e alta precisão.</p>
+      <ul class="service-list">
+        <li>Hemograma completo</li>
+        <li>Exames hormonais</li>
+        <li>PCR e sorologias</li>
+      </ul>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon"><i class="fa fa-x-ray"></i></div>
+      <h3>Diagnóstico por Imagem</h3>
+      <p>Raios-X, ultrassom, tomografia e ressonância com laudos digitais rápidos.</p>
+      <ul class="service-list">
+        <li>Ultrassonografia</li>
+        <li>Tomografia computadorizada</li>
+        <li>Ressonância magnética</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== PARALLAX 1 ===== -->
+<div class="parallax-section">
+  <div class="parallax-bg" style="background-image:url('https://images.unsplash.com/photo-1551601651-2a8555f1a136?auto=format&fit=crop&w=1920&q=80')"></div>
+  <div class="overlay"></div>
+  <div class="parallax-content">
+    <h2>Sua saúde não pode esperar</h2>
+    <p>Agende sua consulta online em menos de 2 minutos. Médicos disponíveis nos próximos dias.</p>
+    <a href="#contato" class="btn btn-primary"><i class="fa fa-calendar-check"></i>Agendar Agora</a>
+  </div>
+</div>
+
+<!-- ===== MÉDICOS ===== -->
+<section id="medicos">
+  <div class="section-header">
+    <span class="section-tag">Nossa Equipe</span>
+    <h2>Médicos Especialistas</h2>
+    <p>Conheça parte da nossa equipe de profissionais altamente qualificados e dedicados à sua saúde.</p>
+    <div class="divider"></div>
+  </div>
+  <div class="table-wrap">
+    <table border="1" cellpadding="6">
+      <caption>Quadro de Médicos</caption>
+      <thead>
+        <tr>
+          <th>Médico(a)</th>
+          <th>Especialidade</th>
+          <th>CRM</th>
+          <th>Horário de Atendimento</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><span class="doctor-name">Dra. Ana Beatriz Lima</span></td>
+          <td><i class="fa fa-heartbeat" style="color:var(--blue-main)"></i> Cardiologia</td>
+          <td><span class="badge-crm">CRM/PI 87432</span></td>
+          <td>Seg–Sex: 08h–17h</td>
+          <td><span class="badge-avail avail-yes">✔ Disponível</span></td>
+        </tr>
+        <tr>
+          <td><span class="doctor-name">Dr. Carlos Eduardo Mota</span></td>
+          <td><i class="fa fa-brain" style="color:var(--blue-main)"></i> Neurologia</td>
+          <td><span class="badge-crm">CRM/PI 64019</span></td>
+          <td>Seg–Sex: 09h–18h</td>
+          <td><span class="badge-avail avail-yes">✔ Disponível</span></td>
+        </tr>
+        <tr>
+          <td><span class="doctor-name">Dra. Fernanda Rocha</span></td>
+          <td><i class="fa fa-baby" style="color:var(--blue-main)"></i> Pediatria</td>
+          <td><span class="badge-crm">CRM/PI 59201</span></td>
+          <td>Seg–Sáb: 08h–18h</td>
+          <td><span class="badge-avail avail-yes">✔ Disponível</span></td>
+        </tr>
+        <tr>
+          <td><span class="doctor-name">Dr. Rafael Almeida</span></td>
+          <td><i class="fa fa-bone" style="color:var(--blue-main)"></i> Ortopedia</td>
+          <td><span class="badge-crm">CRM/PI 71883</span></td>
+          <td>Seg–Sex: 08h–17h</td>
+          <td><span class="badge-avail avail-no">✘ Indisponível</span></td>
+        </tr>
+        <tr>
+          <td><span class="doctor-name">Dra. Juliana Pires</span></td>
+          <td><i class="fa fa-eye" style="color:var(--blue-main)"></i> Oftalmologia</td>
+          <td><span class="badge-crm">CRM/PI 48320</span></td>
+          <td>Seg–Sex: 09h–17h</td>
+          <td><span class="badge-avail avail-yes">✔ Disponível</span></td>
+        </tr>
+        <tr>
+          <td><span class="doctor-name">Dr. Marcos Vinícius Costa</span></td>
+          <td><i class="fa fa-stethoscope" style="color:var(--blue-main)"></i> Clínica Geral</td>
+          <td><span class="badge-crm">CRM/PI 90115</span></td>
+          <td>Seg–Sáb: 07h–19h</td>
+          <td><span class="badge-avail avail-yes">✔ Disponível</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ===== HORÁRIOS ===== -->
+<section id="horarios">
+  <div class="section-header">
+    <span class="section-tag">Funcionamento</span>
+    <h2>Horários de Atendimento</h2>
+    <p>Confira a disponibilidade de cada setor da clínica durante a semana.</p>
+    <div class="divider"></div>
+  </div>
+  <div class="hours-grid">
+    <table>
+      <thead>
+        <tr>
+          <th>Setor</th>
+          <th>Seg–Sex</th>
+          <th>Sábado</th>
+          <th>Domingo</th>
+          <th>Feriado</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Recepção</strong></td>
+          <td class="open-dot">07h – 20h</td>
+          <td class="open-dot">08h – 14h</td>
+          <td class="close-dot">Fechado</td>
+          <td class="close-dot">Fechado</td>
+        </tr>
+        <tr>
+          <td><strong>Clínica Geral</strong></td>
+          <td class="open-dot">07h – 19h</td>
+          <td class="open-dot">08h – 13h</td>
+          <td class="close-dot">Fechado</td>
+          <td class="close-dot">Fechado</td>
+        </tr>
+        <tr>
+          <td><strong>Laboratório</strong></td>
+          <td class="open-dot">06h30 – 16h</td>
+          <td class="open-dot">07h – 11h</td>
+          <td class="close-dot">Fechado</td>
+          <td class="close-dot">Fechado</td>
+        </tr>
+        <tr>
+          <td><strong>Imagem (RX/US)</strong></td>
+          <td class="open-dot">08h – 18h</td>
+          <td class="open-dot">08h – 12h</td>
+          <td class="close-dot">Fechado</td>
+          <td class="close-dot">Fechado</td>
+        </tr>
+        <tr>
+          <td><strong>Cardiologia</strong></td>
+          <td class="open-dot">08h – 17h</td>
+          <td class="close-dot">Fechado</td>
+          <td class="close-dot">Fechado</td>
+          <td class="close-dot">Fechado</td>
+        </tr>
+        <tr>
+          <td><strong>Pediatria</strong></td>
+          <td class="open-dot">08h – 18h</td>
+          <td class="open-dot">08h – 14h</td>
+          <td class="open-dot">09h – 12h</td>
+          <td class="close-dot">Fechado</td>
+        </tr>
+        <tr>
+          <td><strong>Farmácia Parceira</strong></td>
+          <td class="open-dot">07h – 21h</td>
+          <td class="open-dot">08h – 18h</td>
+          <td class="open-dot">09h – 15h</td>
+          <td class="open-dot">09h – 13h</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ===== DEPOIMENTOS ===== -->
+<section id="depoimentos">
+  <div class="section-header">
+    <span class="section-tag">Depoimentos</span>
+    <h2>O que nossos pacientes dizem</h2>
+    <p>A satisfação dos nossos pacientes é o nosso maior reconhecimento.</p>
+    <div class="divider"></div>
+  </div>
+  <div class="testimonials-grid">
+    <div class="testimonial-card">
+      <div class="stars">★★★★★</div>
+      <p>A <strong>Clínica Médica Bem Estar</strong> superou todas as minhas expectativas! Atendimento de altíssimo nível, equipe extremamente atenciosa e estrutura impecável. Me senti seguro em cada consulta. Indico para toda a minha família!</p>
+      <div class="testimonial-author">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNTVwP_3RFb5xAnkXhBPIfwV3lxKHPD_148w&s" alt="Neymar Jr" class="author-avatar" loading="lazy" />
+        <div>
+          <div class="author-name">Neymar da Silva Santos Júnior</div>
+          <div class="author-role">Paciente — Ortopedia</div>
+        </div>
+      </div>
+    </div>
+    <div class="testimonial-card">
+      <div class="stars">★★★★★</div>
+      <p>Profissionais dedicados e muito competentes. Fiz todo o meu check-up aqui e recebi resultados rápidos com laudos detalhados. Uma clínica de verdade que cuida do paciente com excelência e respeito.</p>
+      <div class="testimonial-author">
+        <img src="https://i.pinimg.com/736x/f2/86/fe/f286fe008de894e763b6581a03f56ee4.jpg" alt="Cristiano Ronaldo" class="author-avatar" loading="lazy" />
+        <div>
+          <div class="author-name">Cristiano Ronaldo dos Santos Aveiro</div>
+          <div class="author-role">Paciente — Clínica Geral</div>
+        </div>
+      </div>
+    </div>
+    <div class="testimonial-card">
+      <div class="stars">★★★★★</div>
+      <p>Excelente clínica! Fui atendido com muito carinho e agilidade. Os médicos explicaram tudo com clareza e o ambiente é muito tranquilo e acolhedor. Com certeza voltarei sempre que precisar!</p>
+      <div class="testimonial-author">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPng_OQMJXoeb_lCCVzAUIx5WpBAhWWLAxkg&s" alt="Ronaldinho Gaúcho" class="author-avatar" loading="lazy" />
+        <div>
+          <div class="author-name">Ronaldo de Assis Moreira</div>
+          <div class="author-role">Paciente — Cardiologia</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PARALLAX 2 ===== -->
+<div class="parallax-section parallax-section-2">
+  <div class="parallax-bg" style="background-image:url('https://images.unsplash.com/photo-1530026186672-2cd00ffc50fe?auto=format&fit=crop&w=1920&q=80')"></div>
+  <div class="overlay"></div>
+  <div class="parallax-content">
+    <h2>Telemedicina disponível</h2>
+    <p>Consulte nossos especialistas de onde você estiver, com toda a segurança e praticidade do atendimento presencial.</p>
+    <a href="#contato" class="btn btn-primary"><i class="fa fa-video"></i>Consultar Online</a>
+  </div>
+</div>
+
+<!-- ===== BUSCA ===== -->
+<section id="buscar">
+  <div class="search-box-wrap">
+    <div class="section-tag" style="margin-bottom:10px">Encontre o que Precisa</div>
+    <h2>Busque uma especialidade ou serviço</h2>
+    <p>Digite o nome do médico, especialidade ou procedimento que está procurando.</p>
+    <div class="big-search">
+      <input type="text" id="mainSearch" placeholder="Ex: Cardiologia, Pediatria, Exame de sangue..." onkeydown="if(event.key==='Enter') performSearch()" />
+      <button onclick="performSearch()"><i class="fa fa-magnifying-glass"></i>Buscar</button>
+    </div>
+    <div class="search-tags">
+      <span class="search-tag" onclick="quickSearch('Cardiologia')">Cardiologia</span>
+      <span class="search-tag" onclick="quickSearch('Pediatria')">Pediatria</span>
+      <span class="search-tag" onclick="quickSearch('Laboratório')">Laboratório</span>
+      <span class="search-tag" onclick="quickSearch('Ortopedia')">Ortopedia</span>
+      <span class="search-tag" onclick="quickSearch('Neurologia')">Neurologia</span>
+      <span class="search-tag" onclick="quickSearch('Oftalmologia')">Oftalmologia</span>
+      <span class="search-tag" onclick="quickSearch('Clínica Geral')">Clínica Geral</span>
+      <span class="search-tag" onclick="quickSearch('Imagem')">Diagnóstico por Imagem</span>
+    </div>
+    <div id="search-results"></div>
+  </div>
+</section>
+
+<!-- ===== CONTATO ===== -->
+<section id="contato">
+  <div class="section-header">
+    <span class="section-tag">Fale Conosco</span>
+    <h2>Entre em Contato</h2>
+    <p>Estamos prontos para agendar sua consulta e esclarecer todas as suas dúvidas.</p>
+    <div class="divider"></div>
+  </div>
+  <div class="contact-grid">
+    <div class="contact-info">
+      <h3>Informações de Contato</h3>
+      <ul class="contact-list">
+        <li class="contact-item">
+          <div class="contact-item-icon"><i class="fa fa-location-dot"></i></div>
+          <div class="contact-item-text">
+            <strong>Endereço</strong>
+            <span>Praça da Liberdade, 1597, Centro<br>Teresina – PI, CEP: 64000-040</span>
+          </div>
+        </li>
+        <li class="contact-item">
+          <div class="contact-item-icon"><i class="fa fa-phone"></i></div>
+          <div class="contact-item-text">
+            <strong>Telefone / WhatsApp</strong>
+            <span>(86) 99950-4284</span>
+          </div>
+        </li>
+        <li class="contact-item">
+          <div class="contact-item-icon"><i class="fa fa-envelope"></i></div>
+          <div class="contact-item-text">
+            <strong>E-mail</strong>
+            <span>waldiney99@gmail.com</span>
+          </div>
+        </li>
+        <li class="contact-item">
+          <div class="contact-item-icon"><i class="fa fa-clock"></i></div>
+          <div class="contact-item-text">
+            <strong>Horário de Atendimento</strong>
+            <span>Seg a Sex: 07h – 20h &nbsp;|&nbsp; Sáb: 08h – 14h</span>
+          </div>
+        </li>
+      </ul>
+      <div style="margin-top:28px">
+        <h3 style="margin-bottom:14px">Convênios Aceitos</h3>
+        <ul style="display:flex;flex-wrap:wrap;gap:8px;list-style:none">
+          <li style="background:var(--blue-light);color:var(--blue-dark);padding:5px 14px;border-radius:20px;font-size:.82rem;font-weight:700">Unimed</li>
+          <li style="background:var(--blue-light);color:var(--blue-dark);padding:5px 14px;border-radius:20px;font-size:.82rem;font-weight:700">Bradesco Saúde</li>
+          <li style="background:var(--blue-light);color:var(--blue-dark);padding:5px 14px;border-radius:20px;font-size:.82rem;font-weight:700">Amil</li>
+          <li style="background:var(--blue-light);color:var(--blue-dark);padding:5px 14px;border-radius:20px;font-size:.82rem;font-weight:700">SulAmérica</li>
+          <li style="background:var(--blue-light);color:var(--blue-dark);padding:5px 14px;border-radius:20px;font-size:.82rem;font-weight:700">NotreDame</li>
+          <li style="background:var(--blue-light);color:var(--blue-dark);padding:5px 14px;border-radius:20px;font-size:.82rem;font-weight:700">Porto Seguro</li>
+          <li style="background:var(--green-light);color:var(--green-dark);padding:5px 14px;border-radius:20px;font-size:.82rem;font-weight:700">+ Particular</li>
+        </ul>
+      </div>
+    </div>
+
+    <div>
+      <form class="contact-form" id="contactForm" onsubmit="submitForm(event)">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="fname">Nome Completo *</label>
+            <input type="text" id="fname" name="nome" placeholder="Seu nome" required />
+          </div>
+          <div class="form-group">
+            <label for="fphone">Telefone *</label>
+            <input type="tel" id="fphone" name="telefone" placeholder="(11) 00000-0000" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="femail">E-mail *</label>
+          <input type="email" id="femail" name="email" placeholder="seu@email.com" required />
+        </div>
+        <div class="form-group">
+          <label for="fdate">Data Desejada *</label>
+          <input type="date" id="fdate" name="data" required />
+        </div>
+        <div class="form-group">
+          <label for="fspec">Especialidade / Serviço</label>
+          <select id="fspec" name="especialidade">
+            <option value="">— Selecione —</option>
+            <option>Clínica Geral</option>
+            <option>Cardiologia</option>
+            <option>Neurologia</option>
+            <option>Ortopedia</option>
+            <option>Oftalmologia</option>
+            <option>Pediatria</option>
+            <option>Laboratório</option>
+            <option>Diagnóstico por Imagem</option>
+            <option>Telemedicina</option>
+            <option>Outro</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="ftype">Tipo de Atendimento</label>
+          <select id="ftype" name="tipo">
+            <option value="">— Selecione —</option>
+            <option>Consulta Presencial</option>
+            <option>Telemedicina</option>
+            <option>Exame Laboratorial</option>
+            <option>Exame de Imagem</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="fmsg">Mensagem / Observação</label>
+          <textarea id="fmsg" name="mensagem" placeholder="Descreva brevemente o motivo do contato..."></textarea>
+        </div>
+        <button type="submit" class="btn-form"><i class="fa fa-calendar-check"></i>Agendar Consulta</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="#"><img src="assets/img/logo-bem-estar.png" alt="Clínica Médica Bem Estar" style="height:142px;filter:brightness(0) invert(1);margin-bottom:14px" /></a>
+      <p>Cuidando da saúde e do bem-estar das famílias de Teresina desde 2009, com tecnologia, dedicação e muito carinho.</p>
+      <div class="footer-socials">
+        <a href="https://www.instagram.com/poderdigital.oficial/" class="social-btn" aria-label="Instagram" target="_blank" rel="noopener"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.facebook.com/neysousabr1702" class="social-btn" aria-label="Facebook" target="_blank" rel="noopener"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://wa.me/5586999504284" class="social-btn" aria-label="WhatsApp" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i></a>
+        <a href="https://www.youtube.com/@PoderDigital" class="social-btn" aria-label="YouTube" target="_blank" rel="noopener"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Especialidades</h4>
+      <ul>
+        <li><a href="#servicos">Clínica Geral</a></li>
+        <li><a href="#servicos">Cardiologia</a></li>
+        <li><a href="#servicos">Neurologia</a></li>
+        <li><a href="#servicos">Ortopedia</a></li>
+        <li><a href="#servicos">Oftalmologia</a></li>
+        <li><a href="#servicos">Pediatria</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Serviços</h4>
+      <ul>
+        <li><a href="#servicos">Laboratório</a></li>
+        <li><a href="#servicos">Diagnóstico por Imagem</a></li>
+        <li><a href="#contato">Telemedicina</a></li>
+        <li><a href="#contato">Agendamento Online</a></li>
+        <li><a href="#horarios">Horários</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Institucional</h4>
+      <ul>
+        <li><a href="#sobre">Sobre a Clínica</a></li>
+        <li><a href="#medicos">Nossa Equipe</a></li>
+        <li><a href="#depoimentos">Depoimentos</a></li>
+        <li><a href="#contato">Contato</a></li>
+        <li><a href="#">Trabalhe Conosco</a></li>
+        <li><a href="#">Política de Privacidade</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Clínica Médica Bem Estar — Todos os direitos reservados. CNPJ: 00.000.000/0001-00</span>
+    <span>Desenvolvido com <span style="color:var(--green-mid)">♥</span> por <a href="#">Valdeney Sousa</a></span>
+  </div>
+</footer>
+
+<!-- ===== BACK TO TOP ===== -->
+<div id="back-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+  <i class="fa fa-chevron-up"></i>
+</div>
+
+<!-- ===== WHATSAPP ===== -->
+<a href="https://wa.me/5586999504284" class="whatsapp-float" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+<!-- ===== TOAST ===== -->
+<div class="toast" id="toast"></div>
+
+<script src="assets/js/script.js"></script>
+</body>
+</html>
+
